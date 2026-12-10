@@ -21,6 +21,7 @@ const LANGUAGE_COLORS: Record<string, string> = {
   sql: "#e38c00",
   css: "#8b5cf6",
   html: "#e34c26",
+  xml: "#e34c26",
   yaml: "#cb171e",
   yml: "#cb171e",
   markdown: "#519aba",

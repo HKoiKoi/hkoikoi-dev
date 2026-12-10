@@ -227,6 +227,7 @@ samp,
 }
 .post-content .hljs-keyword,
 .post-content .hljs-selector-tag,
+.post-content .hljs-name,
 .post-content .hljs-literal {
   color: var(--hljs-keyword);
 }
@@ -252,6 +253,7 @@ samp,
   color: var(--hljs-attr);
 }
 .post-content .hljs-built_in,
+.post-content .hljs-meta,
 .post-content .hljs-type,
 .post-content .hljs-class .hljs-title {
   color: var(--hljs-built-in);
