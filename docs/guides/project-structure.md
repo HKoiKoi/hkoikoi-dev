@@ -140,16 +140,16 @@ app/
 
 ## components/ — 컴포넌트
 
-```
+````
 components/
 ├── ui/         # shadcn/ui: avatar, badge, button, card, checkbox, dialog, dropdown-menu,
 │               #            input, label, separator, skeleton, tabs, textarea
 ├── blog/       # category-badge, comments(giscus), post-card, post-list-skeleton, post-pager, tag-badge
 ├── content/    # empty-state, page-header, project-card, publication-item, resume-*, tech-badge
-├── markdown/   # markdown-content (+ 테스트), code-block, code-copy-button: 동기 컴포넌트라 서버·클라이언트 양쪽에서 쓴다
+├── markdown/   # markdown-content (+ 테스트), code-block, code-block-frame(언어 라벨·복사 버튼 틀): 동기 컴포넌트라 서버·클라이언트 양쪽에서 쓴다. code-copy-button, mermaid-block(+ 테스트, ```mermaid 블록을 브라우저에서 다이어그램으로 렌더링, mermaid는 동적 import, securityLevel strict)은 Client Component
 ├── layout/     # site-header, site-footer, mobile-nav, nav-group-dropdown, nav-link, admin-link, scroll-to-top, skip-link, site-logo(헤더의 "h" 마크, currentColor 인라인 SVG)
 └── *.tsx       # theme-switcher (app을 import하는 컴포넌트는 두지 않는다: eslint로 강제)
-```
+````
 
 분류 규칙:
 
